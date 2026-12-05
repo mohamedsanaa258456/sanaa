@@ -1,6 +1,6 @@
 {
   "outdir": "./output",
-  "clientID": "PASTE_YOUR_UNIQUE_UUID_HERE",
+  "clientID": "0a4fb801-adcc-4a8b-8ae4-cd56fae00ce4",
   "mapping": {
     "us": "45.50.96.71",
     "uk": "51.89.255.67",
